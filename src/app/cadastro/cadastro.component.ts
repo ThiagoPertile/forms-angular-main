@@ -19,6 +19,6 @@ export class CadastroComponent implements OnInit {
       this.router.navigate(['sucesso'])
     }else
       alert('formulario invalid')
-      console.log(form);
+      console.log(form.controls);
   }
 }
